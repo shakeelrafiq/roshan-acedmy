@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roshan Home Tuition & Academy</title>
+<meta name="claude:search" content="Website for a home tuition and academy. Parents see classes, subjects, how tuition works and fees, then send an enrollment request on WhatsApp. Styled like a ruled school notebook page with navy ink and a yellow pencil accent. Similar to a coaching centre or tutor landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{--paper:#fffdf6;--ink:#14213d;--muted:#4a5570;--pencil:#ffc93c;--margin:#d64545;--sky:#e8f1fb;--line:#c9d6ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121a2e;--ink:#f3f0e4;--muted:#b3bcd1;--sky:#1b2644;--line:#2c3a5e}}
+:root[data-theme="dark"]{--paper:#121a2e;--ink:#f3f0e4;--muted:#b3bcd1;--sky:#1b2644;--line:#2c3a5e}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;line-height:1.1;margin:0 0 .5em}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav a{text-decoration:none;font-weight:700;margin-left:16px;font-size:.95rem}
+.hero{background:repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px);border-left:3px solid var(--margin);margin:10px 0 0;padding:40px 0 40px 28px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800;max-width:14ch}
+.hero p{max-width:46ch;font-size:1.15rem;margin:0 0 24px;color:var(--muted)}
+.btn{display:inline-block;background:var(--pencil);color:#14213d;font-weight:800;padding:14px 24px;border-radius:6px;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--margin);outline-offset:2px}
+section{padding:56px 0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.box{background:var(--sky);padding:20px;border-radius:4px}
+.box h3{font-size:1.15rem;margin-bottom:.3em}
+.box p{margin:0;color:var(--muted);font-size:.97rem}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:"Bricolage Grotesque",sans-serif;font-weight:800;background:var(--pencil);color:#14213d;min-width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.fees{width:100%;border-collapse:collapse;overflow-x:auto;display:block}
+.fees th,.fees td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+form{display:grid;gap:14px;max-width:460px}
+label{font-weight:700;font-size:.95rem;display:grid;gap:4px}
+input,select{font:inherit;padding:12px;border:2px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.93rem}
+@media (max-width:520px){nav a{margin-left:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Roshan Academy</b><div><a href="#classes">Classes</a><a href="#fees">Fees</a><a href="#enroll">Enroll</a></div></nav>
+<header class="hero">
+<h1>Ghar baithe, behtareen parhai.</h1>
+<p>Home tuition and academy classes for Class 1 to Matric and O/A Levels. Experienced teachers, small batches, and a progress report every month.</p>
+<a class="btn" href="#enroll">Book a free demo class</a>
+</header>
+
+<section id="classes">
+<h2>Classes and subjects</h2>
+<div class="grid">
+<div class="box"><h3>Class 1 to 5</h3><p>English, Urdu, Maths, Science and Quran basics.</p></div>
+<div class="box"><h3>Class 6 to 8</h3><p>All school subjects with weekly tests and homework help.</p></div>
+<div class="box"><h3>Matric (9 and 10)</h3><p>Physics, Chemistry, Biology, Maths and Computer, with board paper practice.</p></div>
+<div class="box"><h3>O/A Levels</h3><p>Maths, Sciences, English and Business, taught by Cambridge-trained tutors.</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How home tuition works</h2>
+<ol class="steps">
+<li><div><b>Book a demo.</b> Send your child's class and subjects. The first class is free.</div></li>
+<li><div><b>Meet your teacher.</b> We match a teacher by subject, area and timing.</div></li>
+<li><div><b>Learn at home or at the academy.</b> One-on-one at home, or a small batch at our centre.</div></li>
+<li><div><b>Track progress.</b> Parents get a short report every month.</div></li>
+</ol>
+</section>
+
+<section id="fees">
+<h2>Monthly fees</h2>
+<table class="fees">
+<tr><th>Class</th><th>Academy batch</th><th>Home tuition</th></tr>
+<tr><td>1 to 5</td><td>Rs. 3,000</td><td>Rs. 6,000</td></tr>
+<tr><td>6 to 8</td><td>Rs. 4,000</td><td>Rs. 8,000</td></tr>
+<tr><td>Matric</td><td>Rs. 5,000</td><td>Rs. 10,000</td></tr>
+<tr><td>O/A Levels</td><td>Rs. 8,000</td><td>Rs. 15,000</td></tr>
+</table>
+<p style="color:var(--muted);font-size:.9rem">Sample fees for testing. Apni asal fees yahan likhein.</p>
+</section>
+
+<section id="enroll">
+<h2>Book a free demo</h2>
+<form id="f">
+<label>Parent's name<input id="n" required autocomplete="name"></label>
+<label>Student's class<select id="c"><option>Class 1 to 5</option><option>Class 6 to 8</option><option>Matric</option><option>O/A Levels</option></select></label>
+<label>Subjects needed<input id="s" placeholder="Maths, Physics" required></label>
+<label>Type<select id="t"><option>Home tuition</option><option>Academy batch</option></select></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form>
+</section>
+</div>
+<footer><div class="wrap">Roshan Home Tuition &amp; Academy, Rawalpindi. Phone: 0300 1234567</div></footer>
+<script>
+var PHONE="923001234567"; // apna WhatsApp number yahan likhein (92 se shuru)
+document.getElementById("f").addEventListener("submit",function(e){
+e.preventDefault();
+var g=function(i){return document.getElementById(i).value};
+var m="Assalam o Alaikum, I want a free demo class.\nParent: "+g("n")+"\nClass: "+g("c")+"\nSubjects: "+g("s")+"\nType: "+g("t");
+window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(m),"_blank");
+});
+</script>
+</body>
+</html>
